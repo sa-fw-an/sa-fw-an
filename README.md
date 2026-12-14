@@ -16,7 +16,7 @@
 <br>
 
 <div align="center">
- <img src="https://nirzak-streak-stats.vercel.app?user=sa-fw-an&theme=nightowl" height="160" alt="GitHub Streak" />
+ <img src="https://streak-stats.demolab.com?user=sa-fw-an&theme=nightowl" height="160" alt="GitHub Streak" />
 </div>
 
 <br>
